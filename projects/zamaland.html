@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zama Land Developers — Case Study | Rimzim Tripathi</title>
+  <meta name="description" content="A real-estate website for a land developer and contractor in Titwala, with a secure customer portal — OTP-verified registration via the Brevo API and a dashboard where buyers see their profile and payment history." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230F2A44'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%235EEAD4'>RT</text></svg>" />
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a href="../index.html" class="brand"><span class="brand-mark">RT</span> Rimzim Tripathi</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../cv/Rimzim-Tripathi-CV.pdf" download class="btn btn-dark btn-sm">Download CV</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <nav class="crumbs"><a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Zama Land Developers</nav>
+
+  <section class="d-hero c-zama" data-aos="fade-up">
+    <span class="tag">Case study 03 · PHP & MySQL · Real estate</span>
+    <h1>Zama Land Developers</h1>
+    <p>A real-estate website for a land developer and contractor in Titwala, with a secure customer portal — OTP-verified registration via the Brevo API and a dashboard where buyers see their profile and payment history.</p>
+    <div class="actions">
+      <a href="https://zamalanddeveloper.com/" target="_blank" rel="noopener" class="btn btn-ghost">Visit live site ↗</a>
+      <a href="../index.html#projects" class="btn btn-line">← All projects</a>
+    </div>
+  </section>
+
+  <div class="facts" data-aos="fade-up" data-aos-delay="150"><div class="fact"><small>Type</small><b>Real-estate portal</b></div><div class="fact"><small>Backend</small><b>PHP</b></div><div class="fact"><small>Database</small><b>MySQL</b></div><div class="fact"><small>Integration</small><b>Brevo API (OTP)</b></div></div>
+
+  <div class="d-layout">
+    <div>
+      <section class="d-section reveal">
+        <p class="eyebrow">Overview</p>
+        <h2>The project</h2>
+        <p>Zama Land Developers and Contractor builds residential and commercial projects in Titwala (W), Kalyan, offering 1RK, 1BHK and 2BHK homes.</p><p>Besides a marketing website that showcases projects, floor plans and offers, the client needed buyers to be able to log in and check their own payment records. I built the customer portal in PHP and MySQL and secured it with email OTP verification using the Brevo API.</p>
+      </section>
+
+      <section class="d-section reveal">
+        <p class="eyebrow">Features</p>
+        <h2>Key modules I built</h2>
+        <div class="mod-grid"><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><h3>OTP Verification (Brevo API)</h3><p>Verified sign-ups and safe password recovery.</p><ul><li>OTP sent to email through the Brevo transactional API</li><li>OTP expiry and validation</li><li>Used for registration and forgot-password</li></ul></div><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div><h3>Customer Registration & Login</h3><p>Each buyer gets a personal account.</p><ul><li>Registration with validation</li><li>Secure login with hashed passwords</li><li>Session-based access control</li></ul></div><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg></div><h3>Profile & Payment History</h3><p>Buyers see their own records.</p><ul><li>Customer profile page</li><li>Instalment / payment history list</li><li>Only the logged-in customer’s data is shown</li></ul></div><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div><h3>Projects & Listings</h3><p>Show what is on sale.</p><ul><li>Project page with site layout and floor plans</li><li>3D views and interior gallery</li><li>1RK / 1BHK / 2BHK offers</li></ul></div><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div><h3>Leads & Contact</h3><p>Turn visitors into enquiries.</p><ul><li>Contact page</li><li>Click-to-call and WhatsApp buttons on every page</li></ul></div><div class="mod"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></div><h3>Admin Side</h3><p>Manage customers and their payments.</p><ul><li>Add and manage customer accounts</li><li>Record payments against customers</li></ul></div></div>
+      </section>
+
+      <section class="d-section reveal">
+        <p class="eyebrow">Implementation</p>
+        <h2>How I built it</h2>
+        <ol class="steps"><li><span><b>Database.</b> Designed MySQL tables for customers, OTP records and payments, linking every payment to a customer account.</span></li><li><span><b>Brevo integration.</b> Called the Brevo transactional email API from PHP to deliver OTP emails, and stored OTPs with an expiry time for validation.</span></li><li><span><b>Authentication.</b> Built registration, login and forgot-password flows with hashed passwords and PHP sessions.</span></li><li><span><b>Customer portal.</b> Created the profile and payment-history pages that query only the logged-in customer’s records.</span></li><li><span><b>Responsive UI.</b> Built a mobile-friendly front-end with clear calls to action for calls, WhatsApp and enquiries.</span></li></ol>
+      </section>
+
+      <section class="d-section reveal">
+        <p class="eyebrow">Outcome</p>
+        <h2>What I learned</h2>
+        <ul class="bullets"><li>Integrating a third-party REST API (Brevo) from PHP</li><li>Designing a secure OTP flow with expiry</li><li>Protecting per-user data in a customer portal</li><li>Building real-estate showcase pages that generate leads</li></ul>
+      </section>
+    </div>
+
+    <aside class="aside" data-aos="fade-left" data-aos-delay="200">
+      <div class="card">
+        <h4>Tech stack</h4>
+        <div class="chips"><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Brevo API</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">Bootstrap</span></div>
+      </div>
+      <div class="card">
+        <h4>Live project</h4>
+        <p style="margin-bottom:14px">zamalanddeveloper.com</p>
+        <a href="https://zamalanddeveloper.com/" target="_blank" rel="noopener" class="btn btn-dark btn-sm">Open website ↗</a>
+      </div>
+      <div class="card">
+        <h4>More projects</h4>
+        <div class="nextlinks"><a href="crm.html">Kumarinfotech CRM <span>→</span></a><a href="indianewss.html">India Newss — News Portal <span>→</span></a><a href="kiti.html">Kumar IT Training Institute <span>→</span></a></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year">2026</span> Rimzim Tripathi · Full Stack Developer</span>
+    <span><a href="../index.html">← Back to portfolio</a></span>
+  </div>
+</footer>
+<a href="#" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

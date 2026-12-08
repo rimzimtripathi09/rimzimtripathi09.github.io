@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rimzim Tripathi — CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy: #0F2A44; --teal: #0F766E; --ink: #1E293B; --body: #3F4B5B; --muted: #6B7787; --line: #E3E8EE; --side: #F3F6F9; }
+  body { background: #dfe3e8; font-family: 'Inter', Arial, sans-serif; color: var(--body); font-size: 9.1pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; margin: 10mm auto; background: #fff; display: grid; grid-template-columns: 64mm 1fr; overflow: hidden; }
+  @media print { body { background: #fff; } .page { margin: 0; } }
+
+  /* sidebar */
+  .side { background: var(--side); padding: 14mm 7mm 10mm 9mm; border-right: 1px solid var(--line); }
+  .mono { width: 17mm; height: 17mm; border-radius: 4mm; background: var(--navy); color: #fff; display: grid; place-items: center; font-family: 'Manrope', Arial; font-weight: 800; font-size: 15pt; margin-bottom: 7mm; }
+  .side h2 { font-family: 'Manrope', Arial; font-size: 8.4pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); margin: 0 0 3mm; padding-bottom: 1.6mm; border-bottom: 1.5px solid var(--teal); display: inline-block; }
+  .side section { margin-bottom: 7mm; }
+  .c-row { margin-bottom: 2.6mm; }
+  .c-row small { display: block; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+  .c-row a, .c-row span { color: var(--ink); text-decoration: none; font-size: 8.6pt; font-weight: 500; word-break: break-word; }
+  .sk { margin-bottom: 3mm; }
+  .sk b { display: block; color: var(--ink); font-size: 8.5pt; font-weight: 700; margin-bottom: .6mm; }
+  .sk span { font-size: 8.4pt; color: var(--body); }
+  .edu { margin-bottom: 3.4mm; }
+  .edu b { display: block; color: var(--ink); font-size: 8.7pt; font-weight: 700; line-height: 1.35; }
+  .edu span { display: block; font-size: 8.2pt; color: var(--muted); }
+
+  /* main */
+  .main { padding: 14mm 12mm 10mm 10mm; }
+  h1 { font-family: 'Manrope', Arial; font-size: 24pt; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.05; }
+  .role { font-size: 10.5pt; font-weight: 600; color: var(--teal); margin-top: 2mm; }
+  .summary { margin-top: 5mm; color: var(--body); font-size: 9.1pt; }
+  .main h2 { font-family: 'Manrope', Arial; font-size: 9pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); margin: 7mm 0 3.2mm; display: flex; align-items: center; gap: 3mm; }
+  .main h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .item { margin-bottom: 4.4mm; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .row h3 { font-size: 10pt; font-weight: 700; color: var(--ink); }
+  .row .date { font-size: 8.2pt; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .org { font-size: 8.7pt; color: var(--teal); font-weight: 600; margin: .4mm 0 1.4mm; }
+  ul { padding-left: 4mm; }
+  li { margin-bottom: 1mm; }
+  li::marker { color: var(--teal); }
+  .proj h3 a { color: var(--ink); text-decoration: none; }
+  .proj .url { font-size: 8pt; color: var(--teal); text-decoration: none; font-weight: 500; }
+  .proj p { margin-top: .6mm; }
+  .stack { font-size: 8pt; color: var(--muted); margin-top: .6mm; }
+  .sites { font-size: 8.6pt; }
+  .sites a { color: var(--body); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="side">
+    <div class="mono">RT</div>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="c-row"><small>Phone</small><a href="tel:+918421674619">+91 84216 74619</a></div>
+      <div class="c-row"><small>Email</small><a href="mailto:rimzimtripathi09@gmail.com">rimzimtripathi09@gmail.com</a></div>
+      <div class="c-row"><small>Location</small><span>Kalyan, Maharashtra</span></div>
+      <div class="c-row"><small>GitHub</small><a href="https://github.com/rimzimtripathi09">github.com/rimzimtripathi09</a></div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="sk"><b>Backend</b><span>PHP, C#, ASP.NET Web Forms</span></div>
+      <div class="sk"><b>Database</b><span>MySQL, SQL Server, Stored Procedures</span></div>
+      <div class="sk"><b>Frontend</b><span>HTML, CSS, JavaScript, jQuery, Bootstrap, Tailwind CSS</span></div>
+      <div class="sk"><b>Integrations</b><span>Brevo API (Email / OTP), Razorpay</span></div>
+      <div class="sk"><b>Tools</b><span>Git &amp; GitHub, Visual Studio, VS Code, SSMS</span></div>
+      <div class="sk"><b>Deployment</b><span>IIS, Hosting &amp; Server Configuration</span></div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu"><b>B.Sc. Information Technology</b><span>University of Mumbai</span><span>2022 – 2025</span></div>
+      <div class="edu"><b>HSC (Class XII)</b><span>Maharashtra State Board</span><span>2020 – 2022</span></div>
+    </section>
+  </aside>
+
+  <main class="main">
+    <h1>Rimzim Tripathi</h1>
+    <div class="role">Full Stack Developer · PHP &amp; .NET</div>
+    <p class="summary">
+      Full Stack Developer with 1+ year of experience building dynamic, database-driven web applications
+      in PHP &amp; MySQL and ASP.NET (C#) &amp; SQL Server. I have delivered a business CRM, a news portal with
+      an admin dashboard and an OTP-secured customer portal — from database design to deployment.
+    </p>
+
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="row"><h3>Full Stack Developer</h3><span class="date">Dec 2025 – Present</span></div>
+      <div class="org">Kumarinfotech, Kalyan</div>
+      <ul>
+        <li>Built a business CRM in ASP.NET, C# and SQL Server with Attendance, Quotation, Invoice, Receipt and Expense modules.</li>
+        <li>Developed PHP &amp; MySQL applications — a multilingual news portal, a real-estate portal and an institute website.</li>
+        <li>Integrated the Brevo API for email OTP verification and password reset.</li>
+        <li>Designed database schemas, wrote stored procedures and deployed live client projects.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Full Stack Developer Intern</h3><span class="date">Aug 2025 – Dec 2025</span></div>
+      <div class="org">Kumarinfotech, Kalyan · 5 months</div>
+      <ul>
+        <li>Developed features in ASP.NET, C# and PHP and managed SQL Server and MySQL databases.</li>
+        <li>Built responsive client websites and supported bug fixing and deployment.</li>
+      </ul>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="item proj">
+      <div class="row"><h3><a href="https://crm.kumarinfotech.com/">Kumarinfotech CRM</a></h3><a class="url" href="https://crm.kumarinfotech.com/">crm.kumarinfotech.com</a></div>
+      <p>Business CRM for attendance, quotations, invoices, receipts and expenses with role-based login.</p>
+      <div class="stack">ASP.NET Web Forms · C# · SQL Server</div>
+    </div>
+    <div class="item proj">
+      <div class="row"><h3><a href="https://indianewss.com/">India Newss</a></h3><a class="url" href="https://indianewss.com/">indianewss.com</a></div>
+      <p>Multilingual news portal with an admin dashboard to publish news and manage categories.</p>
+      <div class="stack">PHP · MySQL · JavaScript</div>
+    </div>
+    <div class="item proj">
+      <div class="row"><h3><a href="https://zamalanddeveloper.com/">Zama Land Developers</a></h3><a class="url" href="https://zamalanddeveloper.com/">zamalanddeveloper.com</a></div>
+      <p>Real-estate website with customer login, email OTP via Brevo and payment history.</p>
+      <div class="stack">PHP · MySQL · Brevo API</div>
+    </div>
+    <div class="item proj">
+      <div class="row"><h3><a href="https://kumaritinstitute.com/">Kumar IT Training Institute</a></h3><a class="url" href="https://kumaritinstitute.com/">kumaritinstitute.com</a></div>
+      <p>Dynamic institute website with courses, blog, gallery and enquiry forms stored in MySQL.</p>
+      <div class="stack">PHP · MySQL · jQuery</div>
+    </div>
+    <p class="sites"><b style="color:var(--ink)">Client websites:</b>
+      <a href="https://www.vibrantideas.co/">vibrantideas.co</a>,
+      <a href="https://kinnarasmita.org/">kinnarasmita.org</a>,
+      <a href="https://kentvalleyinternationalschool.com/">kentvalleyinternationalschool.com</a>,
+      <a href="https://ankur.builders/">ankur.builders</a>
+    </p>
+  </main>
+</div>
+</body>
+</html>
